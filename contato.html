@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="NutriHelp: apoio à organização da assistência alimentar e ao acompanhamento de famílias.">
+  <title>Fale Conosco | NutriHelp</title>
+  <link rel="icon" href="assets/marca.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <header>
+    <div class="wrap header">
+      <a class="brand" href="index.html"><img src="assets/marca.svg" alt="" width="32" height="32"><span>NutriHelp</span></a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="navegacao">Menu</button>
+      <nav id="navegacao" aria-label="Navegação principal"><a href="index.html">Início</a><a href="painel.html">Painel</a><a href="familias.html">Famílias</a><a href="acompanhamento.html">Acompanhamento</a><a href="contato.html" aria-current="page">Fale Conosco</a></nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <div class="wrap app">
+      <div class="breadcrumb"><a href="index.html">Início</a><span aria-hidden="true">/</span><span>Fale Conosco</span></div>
+
+      <div class="pagehead">
+        <h1>Fale Conosco</h1>
+        <p>Preencha o formulário para tirar dúvidas ou deixar uma sugestão sobre o projeto.</p>
+      </div>
+
+      <div class="contact-grid grid gap-8 md:grid-cols-[0.8fr_1.2fr]">
+        <aside>
+          <h2>Sobre o NutriHelp</h2>
+          <p>O NutriHelp foi pensado para organizações que atuam no combate à insegurança alimentar e precisam organizar o atendimento às famílias.</p>
+          <div class="contact-note">
+            <strong>Sobre este formulário</strong>
+            <p>Os dados são validados no navegador e nada é enviado ou armazenado em servidor.</p>
+          </div>
+          <p class="small">Evite incluir documentos, dados de saúde ou informações pessoais de famílias atendidas.</p>
+        </aside>
+
+        <form id="contact-form" novalidate>
+          <p class="small">Os campos marcados com <span aria-hidden="true">*</span><span class="sr-only">asterisco</span> são obrigatórios.</p>
+
+          <div class="form-row grid gap-5 lg:grid-cols-2">
+            <div class="field">
+              <label for="nome">Nome completo <span aria-hidden="true">*</span></label>
+              <input id="nome" name="nome" type="text" autocomplete="name" maxlength="100"
+                     placeholder="Seu nome e sobrenome"
+                     aria-describedby="ajuda-nome erro-nome">
+              <p class="field-hint" id="ajuda-nome">Informe nome e sobrenome, com ao menos duas letras cada.</p>
+              <p class="field-error" id="erro-nome"></p>
+            </div>
+
+            <div class="field">
+              <label for="email">E-mail <span aria-hidden="true">*</span></label>
+              <input id="email" name="email" type="email" autocomplete="email" maxlength="150"
+                     placeholder="voce@exemplo.com"
+                     aria-describedby="ajuda-email erro-email">
+              <p class="field-hint" id="ajuda-email">Usamos o e-mail apenas para responder sua mensagem.</p>
+              <p class="field-error" id="erro-email"></p>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="assunto">Assunto <span aria-hidden="true">*</span></label>
+            <select id="assunto" name="assunto" aria-describedby="erro-assunto">
+              <option value="">Selecione um assunto</option>
+              <option>Conhecer o projeto</option>
+              <option>Dúvida sobre a plataforma</option>
+              <option>Sugestão de melhoria</option>
+              <option>Outro assunto</option>
+            </select>
+            <p class="field-error" id="erro-assunto"></p>
+          </div>
+
+          <div class="field">
+            <label for="mensagem">Descrição da mensagem <span aria-hidden="true">*</span></label>
+            <textarea id="mensagem" name="mensagem" rows="6" maxlength="500"
+                      placeholder="Escreva sua mensagem"
+                      aria-describedby="chars erro-mensagem"></textarea>
+            <div class="form-bottom"><span id="chars" role="status">0 / 500 caracteres</span></div>
+            <p class="field-error" id="erro-mensagem"></p>
+          </div>
+
+          <button class="button" type="submit">Enviar mensagem</button>
+
+          <p id="form-resumo" class="form-summary" role="alert" tabindex="-1" hidden></p>
+          <p id="form-feedback" class="feedback" role="status" tabindex="-1" hidden></p>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer><div class="wrap footer"><a class="footer-brand" href="index.html">NutriHelp</a><div><p>Projeto acadêmico · Engenharia de Software · FIAP</p><p>ODS 2 - Fome Zero e Agricultura Sustentável</p></div><a href="contato.html">Fale Conosco</a></div></footer>
+</body>
+</html>

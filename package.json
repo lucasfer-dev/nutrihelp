@@ -1,0 +1,13 @@
+{
+  "devDependencies": {
+    "@tailwindcss/cli": "4.3.0",
+    "tailwindcss": "4.3.0"
+  },
+  "name": "nutrihelp-fase3",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/input.css -o ./assets/style.css --minify",
+    "watch:css": "tailwindcss -i ./src/input.css -o ./assets/style.css --watch"
+  }
+}

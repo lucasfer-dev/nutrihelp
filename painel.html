@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="NutriHelp: apoio à organização da assistência alimentar e ao acompanhamento de famílias.">
+  <title>Painel | NutriHelp</title>
+  <link rel="icon" href="assets/marca.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <header>
+    <div class="wrap header">
+      <a class="brand" href="index.html"><img src="assets/marca.svg" alt="" width="32" height="32"><span>NutriHelp</span></a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="navegacao">Menu</button>
+      <nav id="navegacao" aria-label="Navegação principal"><a href="index.html">Início</a><a href="painel.html" aria-current="page">Painel</a><a href="familias.html">Famílias</a><a href="acompanhamento.html">Acompanhamento</a><a href="contato.html">Fale Conosco</a></nav>
+    </div>
+  </header>
+  <main id="conteudo"><div class="wrap app"><div class="breadcrumb"><a href="index.html">Início</a><span aria-hidden="true">/</span><span>Painel</span></div><div class="pagehead"><h1>Painel de atendimentos</h1><p>Visão geral da organização e dos próximos atendimentos.</p></div><p class="demo">Dados demonstrativos: famílias, indicadores e datas são fictícios.</p><div class="stats grid grid-cols-2 gap-4 lg:grid-cols-4"><article><strong>150</strong><span>famílias cadastradas</span></article><article><strong class="number-alert">28</strong><span>prioridade alta</span></article><article><strong>64</strong><span>atendimentos no mês</span></article><article><strong>12</strong><span>reavaliações pendentes</span></article></div><div class="dashboard-grid grid gap-6 lg:grid-cols-2"><article class="panel"><h2>Distribuição por prioridade</h2><div class="distribution"><div class="donut" role="img" aria-label="150 famílias: 28 de prioridade alta, 54 de prioridade média e 68 de prioridade regular"><div><strong>150</strong><span>famílias</span></div></div><ul class="legend"><li><span class="legend-key high-key"></span><span>Alta <b>28</b><small>18,7%</small></span></li><li><span class="legend-key medium-key"></span><span>Média <b>54</b><small>36,0%</small></span></li><li><span class="legend-key regular-key"></span><span>Regular <b>68</b><small>45,3%</small></span></li></ul></div><p class="small">A prioridade apoia a organização do atendimento e não substitui a avaliação profissional.</p></article><article class="panel"><div class="panel-title"><h2>Atendimentos pendentes</h2><a href="acompanhamento.html">Ver histórico</a></div><div class="table-scroll compact-table"><table><caption class="sr-only">Exemplos de próximos atendimentos</caption><thead><tr><th scope="col">Família</th><th scope="col">Prioridade</th><th scope="col">Data prevista</th></tr></thead><tbody><tr><td><a href="familias.html#F001">Família Silva</a></td><td><span class="badge high">Alta</span></td><td>17/11/2026</td></tr><tr><td><a href="familias.html#F002">Família Oliveira</a></td><td><span class="badge high">Alta</span></td><td>18/11/2026</td></tr><tr><td><a href="familias.html#F003">Família Santos</a></td><td><span class="badge medium">Média</span></td><td>19/11/2026</td></tr><tr><td><a href="familias.html#F005">Família Costa</a></td><td><span class="badge regular">Regular</span></td><td>20/11/2026</td></tr></tbody></table></div><a class="inline-link panel-link" href="familias.html">Consultar todas as famílias</a></article></div></div></main>
+  <footer><div class="wrap footer"><a class="footer-brand" href="index.html">NutriHelp</a><div><p>Projeto acadêmico · Engenharia de Software · FIAP</p><p>ODS 2 - Fome Zero e Agricultura Sustentável</p></div><a href="contato.html">Fale Conosco</a></div></footer>
+</body>
+</html>
